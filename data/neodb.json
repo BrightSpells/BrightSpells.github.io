@@ -5,7 +5,7 @@
   "start_date": null,
   "counts": {
     "series": 247,
-    "film": 229,
+    "film": 230,
     "book": 28,
     "game": 0
   },
@@ -25,6 +25,27 @@
   ],
   "detail_start_year": 2023,
   "entries": [
+    {
+      "id": "3LMDlofw61HXQDdJitCAVr",
+      "guid": "neodb:3LMDlofw61HXQDdJitCAVr",
+      "type": "film",
+      "title": "Ratatouille (美食总动员)",
+      "score": 3.5,
+      "date": "2026-11-24",
+      "timestamp": "2026-11-25T02:31:01.221000+00:00",
+      "comment": "好萌的电影，看的时候一直很紧张remy究竟怎么揭露身份，没想到厨子同事听了都走了，ego验证完之后开了一间人类和耗子餐厅。法国人好彪悍，开枪杀耗子，情侣吵架也吵吵就拔枪出来（然后又亲上了）。linguini冒名顶替到接手餐厅的时候傲慢了起来，remy悄悄偷餐厅的食物吵了架之后带着整个clan来偷，确实是人（鼠）之常情。不过确实年纪大了十分现实了，代入了一下开头的老太太发现房梁上全是耗子（朋友语：这家不能要了）和colette开门看见一厨房耗子，我真的要昏迷了，虽然耗子给health inspector和前厨子头困了关起来好好笑，但实在是无法接受有耗子的生活……",
+      "url": "https://neodb.social/movie/3LMDlofw61HXQDdJitCAVr",
+      "post_url": "https://neodb.social/@MinskyMoment/posts/648244201219538632/",
+      "cover": "https://neodb.social/m/movie/2021/09/1474cfa683-0883-40ca-9c52-4ae4e485c428.jpg",
+      "category": "movie",
+      "original_title": "Ratatouille",
+      "chinese_title": "美食总动员",
+      "languages": [
+        "en",
+        "fr"
+      ],
+      "title_metadata_version": 2
+    },
     {
       "id": "4sR6K7KATcvBAntFHHFFIR",
       "guid": "neodb:4sR6K7KATcvBAntFHHFFIR",
@@ -1034,7 +1055,7 @@
       "comment": "啊啊啊这季好荒诞的感觉！尤其是中间被油漆罐子意外事故那段！这一季River十分distracted的感觉，也依旧十分喜欢爷爷！Diana终于得偿所愿了，但是下一季预告似乎她也遇到了危机，什么first desk诅咒！太好看了找时间要把前面都复习一遍！",
       "url": "https://neodb.social/tv/season/11gIPTZBOQ9qmLUlCRytQu",
       "post_url": "https://neodb.social/@MinskyMoment/posts/506188638801605776/",
-      "cover": "https://neodb.social/m/item/tmdb_tvseason/2025/09/13/99b614c5-1438-40a9-a89c-49e09e722734.jpg",
+      "cover": "https://neodb.social/m/item/bangumi/2026/11/24/e978f3eb-152d-469e-8517-c31adb00f27c.jpg",
       "category": "tv",
       "original_title": "Slow Horses Season 5",
       "chinese_title": "第 5 季",
@@ -3941,7 +3962,7 @@
       "id": "0rAR1pNp7tUmUfJWXJCvzK",
       "guid": "neodb:0rAR1pNp7tUmUfJWXJCvzK",
       "type": "series",
-      "title": "德里女孩 第三季",
+      "title": "Derry Girls (德里女孩 第三季)",
       "score": 5,
       "date": "2022-12-26",
       "timestamp": "2022-12-27T03:40:03.213000+00:00",
@@ -3950,7 +3971,7 @@
       "post_url": "https://neodb.social/@MinskyMoment/posts/257226887465743392/",
       "cover": "https://neodb.social/m/movie/2022/04/151c265a1a-8320-4139-be1f-d3c2b6f388f8.jpg",
       "category": "tv",
-      "original_title": "德里女孩 第三季",
+      "original_title": "Derry Girls",
       "chinese_title": "德里女孩 第三季",
       "languages": [
         "en"
