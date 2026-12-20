@@ -5,7 +5,7 @@
   "start_date": null,
   "counts": {
     "series": 247,
-    "film": 230,
+    "film": 231,
     "book": 28,
     "game": 0
   },
@@ -25,6 +25,26 @@
   ],
   "detail_start_year": 2023,
   "entries": [
+    {
+      "id": "2g9Ag60pRHqx7infoe7SKC",
+      "guid": "neodb:2g9Ag60pRHqx7infoe7SKC",
+      "type": "film",
+      "title": "Way of the Warrior Kid (海豹小子)",
+      "score": 4.5,
+      "date": "2026-12-17",
+      "timestamp": "2026-12-18T04:00:00+00:00",
+      "comment": "好喜欢，太温馨了，一直在哭。Sarah和jake之间的相处好喜欢啊，还有一些只言片语间展现出来他们作为sibling一起长起来的亲密，jake说sarah以前也去河里游泳，说他们的妈妈也会像Sarah查看Marc状态那样查看他们。jake说自己小时候还被抓起来过，感觉和Kenny的经历也形成了一些呼应，都有一些redemption的故事。\nmarc在kyle墓前和jake说那些话的时候，不知道jake会在想什么，毕竟jake自己也想回去，但是手的神经损伤让他无法回去。医生说这需要时间，需要契机，这不仅仅是做出一个选择。我感觉jake玩那个吉他游戏和手恢复之间应该也没有因果关系，只是一个契机。\njake和marc的相处真的太温馨了，Marc第一次做引体向上的时候，跳起来坚持了很短的时间，jake在那里坚定不移地用很严肃的语气说特别好，太萌了。Sarah也是一个很好的妈妈，看着marc真的做到了13个引体向上发自内心地为儿子开心。还有看见儿子踹倒垃圾桶之后赞扬了一声没忘让marc收拾干净，唉，太温馨了。要是能有一些marc爹去世之前的和老婆和小舅子相处的场景就好了，jake抱着对自己踢踢打打的小外甥说我也想念你爸爸那里我真的嗷嗷哭。\n最后这个大风预警、校车翻了还引发森林大火的情节实在是有点太戏剧化了。不仅让marc救了kenny两个人冰释前嫌了，还让marc做到了之前不敢的从大桥上跳下去的约定，最后还安排在发奖章的仪式上和舅舅重逢，实在是太多进展了！\n最后我真的太脸盲了，jake是Chris Pratt演的，就是银河护卫队那个Chris Pratt，我靠，一点也没认出来，甚至知道他也演了星爵之后还觉得这怎么能是同一个人。真的服了啊！！",
+      "url": "https://neodb.social/movie/2g9Ag60pRHqx7infoe7SKC",
+      "post_url": "https://neodb.social/@MinskyMoment/posts/656817011197500712/",
+      "cover": "https://neodb.social/m/item/doubanmovie/2026/09/22/4600bc8f-dff7-4da0-9d02-7a98fc99feca.webp",
+      "category": "movie",
+      "original_title": "Way of the Warrior Kid",
+      "chinese_title": "海豹小子",
+      "languages": [
+        "en"
+      ],
+      "title_metadata_version": 2
+    },
     {
       "id": "3LMDlofw61HXQDdJitCAVr",
       "guid": "neodb:3LMDlofw61HXQDdJitCAVr",
@@ -495,7 +515,7 @@
       "comment": "剧情感觉乱七八糟的，打架打得也不怎么讲道理，但是挺热闹的很下饭。看完就记得Hugh Jackman要演到90了哈哈哈哈哈哈哈！最后xman和大家年轻时候的片段真的感觉恍如隔世啊！",
       "url": "https://neodb.social/movie/4A6VY5sBh63xqw6znDWo4q",
       "post_url": "https://neodb.social/@MinskyMoment/posts/576146077297507248/",
-      "cover": "https://neodb.social/m/item/movie/2026/10/17/c5959c08-1cf5-4352-882e-50590170d9ff.jpg",
+      "cover": "https://neodb.social/m/item/tmdb_movie/2026/12/20/a32a219f-6df6-4bad-a7e9-1a3364a4da9b.jpg",
       "category": "movie",
       "original_title": "Deadpool & Wolverine",
       "chinese_title": "死侍3",
