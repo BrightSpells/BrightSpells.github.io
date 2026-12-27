@@ -4,8 +4,8 @@
   "limited": false,
   "start_date": null,
   "counts": {
-    "series": 247,
-    "film": 231,
+    "series": 248,
+    "film": 234,
     "book": 28,
     "game": 0
   },
@@ -26,6 +26,67 @@
   "detail_start_year": 2023,
   "entries": [
     {
+      "id": "3uv4rfKjondiU7Mbo3VvOg",
+      "guid": "neodb:3uv4rfKjondiU7Mbo3VvOg",
+      "type": "film",
+      "title": "Hamilton (汉密尔顿)",
+      "score": 5,
+      "date": "2026-12-23",
+      "timestamp": "2026-12-24T05:22:57.040000+00:00",
+      "comment": "看剪辑看到Ten Duel Commandments，想起来还一直没看Hamilton，于是终于看了。虽然是分了好几顿饭看完的，但是真的好好看啊，曲儿也好听。最后Eliza的歌看得我嗷嗷哭啊，保留Hamilton的遗产、整理他的写作，尤其是听到她开了家孤儿院之后哭得更厉害了，唉！\n边看边上网搜了很多东西，看到Philip决斗死亡了的时候，上网搜索他们两个有几个孩子，结果震撼地发现一共有八个！而且基本都活了很久！Jefferson，Madison，和Burr去逼问Hamilton是不是贪污公款的时候，Hamilton说我只是婚外情被敲诈了，那里有点点好笑，虽然后面Eliza心碎我立刻就笑不出来了（。不过很感慨啊，那还是一个婚外情就当不了总统的时代，看看现在，无语啊。看到King George的歌的时候不自觉地盯着他流出来的口水看，一度以为看错了，上网一搜发现原来真的这样……\nAmerican Elections: Wicked Game这个播客开头几集听了好几遍了，因为一直没分清Adams Hamilton Jefferson和 Madison, 于是总在从头听。感觉看完这个之后再听可能能好不少了。这两天再听一遍试试！",
+      "url": "https://neodb.social/movie/3uv4rfKjondiU7Mbo3VvOg",
+      "post_url": "https://neodb.social/@MinskyMoment/posts/658796716950592744/",
+      "cover": "https://neodb.social/m/item/tmdb_movie/2025/01/20/825acba6-67f7-46bb-ab6c-f88057dbb100.jpg",
+      "category": "movie",
+      "original_title": "Hamilton",
+      "chinese_title": "汉密尔顿",
+      "languages": [
+        "fr",
+        "en"
+      ],
+      "title_metadata_version": 2
+    },
+    {
+      "id": "2ZuKukHvwtBUm9i0RiliIF",
+      "guid": "neodb:2ZuKukHvwtBUm9i0RiliIF",
+      "type": "film",
+      "title": "Spirited (热情洋溢)",
+      "score": 5,
+      "date": "2026-12-20",
+      "timestamp": "2026-12-21T05:38:19.110000+00:00",
+      "comment": "好喜欢，好热闹，开头新人大哥问怎么说话说说唱起来了，上司答曰这是musical，直接笑了！还有present一要唱歌Marley就妥协也好好笑。Ryan Reynolds好萌啊，尤其是一开始穿着西装的衣冠禽兽的时候。present和Kimberly要谈恋爱之前我一直以为will Ferrell是个老头演了个老头，结果一搜人本人演这个的时候可能刚五十出头，和octavia Spencer就差了三岁而非我以为的三十！大受震撼啊，可能因为哪哪都有will Ferrell我一直以为他七十多了！Clint挑起圣诞树战胜之后jimmy Fallon那段笑死我了，放在这里也好合适！特别喜欢Clint小时候的情节，还很喜欢他和姐姐的所有段落，特别好的姐姐，弟弟热情地像只大金毛。他最后说他做了这种事难受两天会自然合理化整件事，实在是非常坦然的一个人。不过这个结局确实感觉不知道该怎么说，unredeemable的两个人一个改变了就死了，一个改变了仨礼拜就死了，而Clint之前看到的未来干着坏事活了九十多，好人不长命祸害遗千年啊！感觉要是present没退休的话，Kimberly不会被影响，也不会和wren说那些，可能后面的事就真的发生了。clint对小孩真的挺温情的，回到present的回忆里还三过present不要对小孩爆粗，也颇能解释为什么他之后会那么急切地想阻止wren发布那条视频。good afternoon被演绎成粗口也好好笑啊，虽然我一直觉得good day是一个愤怒的冷淡的消极的很适合吵架之后的告别短语，但是这里good afternoon这么用太好笑了！！",
+      "url": "https://neodb.social/movie/2ZuKukHvwtBUm9i0RiliIF",
+      "post_url": "https://neodb.social/@MinskyMoment/posts/657713424697416832/",
+      "cover": "https://neodb.social/m/movie/2022/11/2957dcf34c-79f9-45d3-97a3-ba3116fb41e1.jpg",
+      "category": "movie",
+      "original_title": "Spirited",
+      "chinese_title": "热情洋溢",
+      "languages": [
+        "en"
+      ],
+      "title_metadata_version": 2
+    },
+    {
+      "id": "2vOhw0XQ9qVGCVkaSI9BwZ",
+      "guid": "neodb:2vOhw0XQ9qVGCVkaSI9BwZ",
+      "type": "film",
+      "title": "The Nightmare Before Christmas (圣诞夜惊魂)",
+      "score": 4,
+      "date": "2026-12-20",
+      "timestamp": "2026-12-20T22:22:23.532000+00:00",
+      "comment": "我天太喜欢了，之前在迪士尼万圣节晚会上看了那个反派歌大乱炖，中间听到oogie boogie's song，当时感觉这个you're joking you're joking I can't believe my eyes怎么和cars 3里McQueen的道歉歌I'm sorry I'm sorry I'm sorry that I yelled一个调啊，最近在Disney plus上翻翻找到了这个于是看了。jack第一次进Christmasland的时候看到那些绚丽的色彩在里面惊讶what's this的时候真的好好看。halloween小镇的人把santa claus听成sandy claws怪好玩的。感觉Jack是想带去一些欢乐的，结果不会，于是就按照自己的理解准备了吓人的礼物，但是村里其他的人可能并不想带去欢乐只想带去惊吓哈哈哈哈。Jack在天上以为开炮是为了庆祝那里有点悲伤，直到最后真的被击中了才意识到真的是想把自己射下来，就是没想到Jack意识到自己只能当pumpkin king之后竟然打开坟就直接回去了！！不是，这么方便的吗！但是也有那么一点点隐约的做了halloween town的鬼就只能办halloween了，很强烈的各司其职的感觉，但是Santa Claus说临时take over节日又削弱了一点这个感觉。最后结局好快乐，Santa Claus过来也给halloween town下了雪，小镇居民玩得也很开心，非常圣诞合家欢了！最没想到的大概是这怎么还要恋爱一下啊……",
+      "url": "https://neodb.social/movie/2vOhw0XQ9qVGCVkaSI9BwZ",
+      "post_url": "https://neodb.social/@MinskyMoment/posts/657603716404895448/",
+      "cover": "https://neodb.social/m/movie/2021/09/155680c72d-8436-4d6f-b2a8-23840474aaf7.jpg",
+      "category": "movie",
+      "original_title": "The Nightmare Before Christmas",
+      "chinese_title": "圣诞夜惊魂",
+      "languages": [
+        "en"
+      ],
+      "title_metadata_version": 2
+    },
+    {
       "id": "2g9Ag60pRHqx7infoe7SKC",
       "guid": "neodb:2g9Ag60pRHqx7infoe7SKC",
       "type": "film",
@@ -40,6 +101,26 @@
       "category": "movie",
       "original_title": "Way of the Warrior Kid",
       "chinese_title": "海豹小子",
+      "languages": [
+        "en"
+      ],
+      "title_metadata_version": 2
+    },
+    {
+      "id": "3QGyziSdHVJLTr7jipedWF",
+      "guid": "neodb:3QGyziSdHVJLTr7jipedWF",
+      "type": "series",
+      "title": "Vision Quest (幻视任务)",
+      "score": 4,
+      "date": "2026-12-17",
+      "timestamp": "2026-12-18T04:00:00+00:00",
+      "comment": "感觉时而好看时而不好看，所以看了很长时间才看完。第一集看见Jarvis开心坏了，虽然感觉他不会是一个对着Stark以外的人喊sir的ai，但还是觉得很喜欢，就是没想到他又死了一遍我靠（捶桌子。看见Edith想起来她在蜘蛛侠里出现之后同人图画的Jarvis和friday两只鸟叨Edith小麻雀说我们stark家没有这么丢人的ai，这里Edith也是靠谱的ai了。\nvision和Tommy好萌，Tommy和billy也好萌，billy这么多年一直在寻找，最后成功来到了Tommy身边，vision看见他一把拉过来三个人抱在一起好温馨。ultron和vision也挺萌的，不过我看着没有太多父子的感觉。他俩一起过interpol机器人检验的时候说究竟有几个消防栓那里好好笑啊。ai和互联网的意向的具像化真的好有意思，ultron和vision在翻看探员的ig是在小本本上翻页，他们也会接电话打电话，签合同。虽然cunk on earth没看下去，但是看见host出现还是不由自主笑了一下，friday找到她之前真的没意识到这是个ai啊啊啊，看她报出来自己的编号的时候真的笑出声了！不过也没想到机器人也还恋爱了一下，ultron从头到尾也很动机成谜，虽然最后总能给圆回来，但是太random了点。",
+      "url": "https://neodb.social/tv/season/3QGyziSdHVJLTr7jipedWF",
+      "post_url": "https://neodb.social/@MinskyMoment/posts/657598874676272656/",
+      "cover": "https://neodb.social/m/item/doubanmovie/2026/09/27/ad7c0623-8972-4910-ba16-ebdc3203f8d0.webp",
+      "category": "tv",
+      "original_title": "Vision Quest",
+      "chinese_title": "幻视任务",
       "languages": [
         "en"
       ],
